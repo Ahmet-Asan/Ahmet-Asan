@@ -16,7 +16,7 @@ I’m Ahmet Asan, a mobile developer based in Kocaeli, Türkiye, and founder of 
 
 ## AM0 Devs
 
-We build mobile products for education and everyday use, alongside games for Android. Our application work includes school operations, appointment booking, habit tracking and offline document processing. On the game side, we work with phone motion sensors and precise timing in **TiltMatch**, and we’re developing a **Godot 4 / GDScript** puzzle game.
+We build mobile products for education and everyday use, alongside games for Android. Our application work includes school operations, appointment booking, habit tracking and offline document processing. On the game side, we work with phone motion sensors and precise timing in **TiltMatch**, and we’re developing **Dizorya**, an Android puzzle game built with Godot 4 and GDScript.
 
 ## Projects
 
@@ -30,10 +30,9 @@ We build mobile products for education and everyday use, alongside games for And
 
 | Project | What it does |
 | :--- | :--- |
-| **Blok Bulmaca** | Android block puzzle built with Godot, with endless and level-based modes. |
+| **Dizorya** | Android block puzzle with endless and level-based modes. [Board rules demo](https://gist.github.com/Ahmet-Asan/0fa0a12b6e735cb482a42206bb83cb91) |
 | **Sprout** | Offline habit tracker that turns progress into plant growth. [Project page](https://am0-devs.github.io/) |
 | **ResVasyon** | Restaurant table reservations and appointments for barbers and salons. |
-| **Optik** | Offline answer-sheet scanning and exam scoring on Android. |
-| **Tarayıcı** | Document scanning with automatic corner detection, perspective correction and PDF/JPG export. |
+| **Formeyra** | Offline scanner project covering optical answer sheets, exam scoring and document capture with PDF/JPG export. The earlier implementation was called Optik. [Answer review demo](https://gist.github.com/Ahmet-Asan/b94c7a6285625c0920cab104aa687719) |
 
 [Developer site source](https://github.com/AM0-Devs/am0-devs.github.io) · [App policies repository](https://github.com/AM0-Devs/app-policies)
