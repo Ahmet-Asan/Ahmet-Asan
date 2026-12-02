@@ -8,9 +8,12 @@ I’m Ahmet Asan, a mobile developer based in Kocaeli, Türkiye, and founder of 
 
 | Area | What I work with |
 | :--- | :--- |
-| **Mobile development** | Flutter and Dart, Android interfaces and multi-role application flows |
+| **Mobile development** | Flutter and Dart for Android and iOS, adaptive phone and tablet interfaces, and multi-role application flows |
+| **App architecture and API integration** | Riverpod state management, layered app architecture, REST API integration and JSON parsing |
+| **Business intelligence and ERP** | Mobile dashboards and reporting, ERP data-source workflows, and PowerPoint export and email attachments |
 | **Backend and local data** | Firebase Authentication, Cloud Firestore, Firebase Storage and SQLite |
-| **Testing and releases** | Firebase Emulator Suite, Android device testing and Google Play releases |
+| **Localization** | Turkish, English and German UI localization, translation catalogs and web-to-mobile feature parity |
+| **Testing and releases** | Flutter widget and API integration tests, Firebase Emulator Suite, Android device testing, Google Play releases and iOS TestFlight preparation |
 | **Product and team leadership** | Product planning, team coordination and end-to-end feature delivery |
 | **Systems and hardware** | Linux, operating-system setup and computer hardware troubleshooting |
 
