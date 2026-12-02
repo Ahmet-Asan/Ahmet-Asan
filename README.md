@@ -16,7 +16,7 @@ I’m Ahmet Asan, a mobile developer based in Kocaeli, Türkiye, and founder of 
 
 ## AM0 Devs
 
-We build mobile products for education and everyday use, alongside games for Android. Our application work includes school operations, appointment booking, habit tracking and offline document processing. On the game side, we work with phone motion sensors and precise timing in **TiltMatch**, and we’re developing **Dizorya**, an Android puzzle game built with Godot 4 and GDScript.
+We build mobile apps and games for Android. Our published work spans school operations and motion-controlled gameplay.
 
 ## Projects
 
@@ -25,14 +25,3 @@ We build mobile products for education and everyday use, alongside games for And
 **OkulNet** · A school operations platform. I lead the team and contribute to attendance tracking, parent notifications and appointment scheduling. [Google Play](https://play.google.com/store/apps/details?id=com.am0.okulnet)
 
 **TiltMatch** · A motion-controlled Android reaction game with millisecond timing and editions for individual play and organized competitions. [Premium](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium) · [Tournament](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.tournament)
-
-### More from AM0 Devs
-
-| Project | What it does |
-| :--- | :--- |
-| **Dizorya** | Android block puzzle with endless and level-based modes. [Board rules demo](https://gist.github.com/Ahmet-Asan/0fa0a12b6e735cb482a42206bb83cb91) |
-| **Sprout** | Offline habit tracker that turns progress into plant growth. [Project page](https://am0-devs.github.io/) |
-| **ResVasyon** | Restaurant table reservations and appointments for barbers and salons. |
-| **Formeyra** | Offline scanner project covering optical answer sheets, exam scoring and document capture with PDF/JPG export. The earlier implementation was called Optik. [Answer review demo](https://gist.github.com/Ahmet-Asan/b94c7a6285625c0920cab104aa687719) |
-
-[Developer site source](https://github.com/AM0-Devs/am0-devs.github.io) · [App policies repository](https://github.com/AM0-Devs/app-policies)
