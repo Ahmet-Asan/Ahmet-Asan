@@ -1,3 +1,5 @@
+**English** · [Türkçe →](./README.tr.md)
+
 ![Ahmet Asan — Founder of AM0 Devs and mobile developer](./assets/ahmet-asan-banner.png)
 
 I’m Ahmet Asan, a mobile developer based in Kocaeli, Türkiye, and founder of [AM0 Devs](https://github.com/AM0-Devs). I develop Android applications and coordinate the team’s work across product planning, implementation, device testing and releases.
