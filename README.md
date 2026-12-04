@@ -4,7 +4,7 @@
 
 I’m Ahmet Asan, a mobile developer based in Kocaeli, Türkiye, and founder of [AM0 Devs](https://github.com/AM0-Devs). I develop Android applications and coordinate the team’s work across product planning, implementation, device testing and releases.
 
-[LinkedIn](https://www.linkedin.com/in/ahmet-asan-a792bb387) · [AM0 Devs on GitHub](https://github.com/AM0-Devs) · [Google Play](https://play.google.com/store/apps/dev?id=4836871961256269885)
+[LinkedIn](https://www.linkedin.com/in/ahmet-asan-a792bb387) · [AM0 Devs on GitHub](https://github.com/AM0-Devs) · [Google Play](https://play.google.com/store/apps/dev?id=4836871961256269885) · [AI Lounge community](https://ai.lounge.ai/@ahmet-asan)
 
 ## Skills
 
