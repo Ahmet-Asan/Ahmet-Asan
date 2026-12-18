@@ -13,7 +13,7 @@
 
 ## Hakkımda
 
-Ben Ahmet Asan. Kocaeli’de yaşayan bir full-stack geliştirici ve AM0 Devs’in kurucusuyum. Web arayüzleri ve mobil uygulamalar geliştiriyorum, API ve veri tabanı entegrasyonları yapıyorum. Proje gerektirdiğinde sunucu ve yayına alma işleriyle de ilgileniyorum. AM0 Devs’te ekibin çalışmalarını planlamadan test ve yayına kadar koordine ediyorum.
+Ben Ahmet Asan. Kocaeli’de yaşayan bir full-stack geliştirici ve AM0 Devs’in kurucusuyum. Web arayüzleri ve iOS ile Android için mobil uygulamalar geliştiriyorum. API ve veri tabanı entegrasyonları yapıyor, proje gerektirdiğinde sunucu ve yayına alma işleriyle ilgileniyorum. AM0 Devs’te her projenin planlamasını yürütüyor, geliştirme, test ve yayın aşamalarına katkı sağlıyorum.
 
 ![Web, mobil ve sunucu çalışmalarını gösteren piksel animasyon](./assets/pixel-story-intro-tr.webp)
 
@@ -42,6 +42,20 @@ Proje sayfalarımızı, uygulama indirme bağlantılarını ve gizlilik politika
 ![Tarayıcıda proje kartlarını sırayla öne çıkaran piksel animasyon](./assets/pixel-story-am0-devs.webp)
 
 [Web sitesinin GitHub deposu](https://github.com/AM0-Devs/am0-devs-site) · [AM0 Devs proje kataloğunu gör](https://am0-devs-site.web.app/projeler/).
+
+## Geliştirme aşamasında
+
+### AM0 Engine
+
+Mobil ve PC için geliştirdiğimiz 2D ve 2.5D oyunlarda kullanmak üzere C++20 ve SDL3 ile sıfırdan bir oyun motoru yazıyoruz. Motorun geliştirilmesine katkı sağlıyorum ve ekibimizle birlikte küçük bir örnek oyun üzerinden motoru sınayarak ilerliyoruz. Projeyi yakında herkese açmayı planlıyoruz.
+
+![İzometrik oyun ızgarasında ilerleyen bir nesnenin piksel animasyonu](./assets/pixel-story-engine.webp)
+
+[**AM0 Engine proje sayfası**](https://am0-devs-site.web.app/projeler/am0-engine/)
+
+## GitHub istatistikleri ve katkılar
+
+[![GitHub profil istatistikleri ve son bir yıllık katkı takvimi](./assets/github-activity-tr.webp)](https://github.com/Ahmet-Asan?tab=overview#js-contribution-activity-description)
 
 ## Teknolojiler ve çalışma alanlarım
 

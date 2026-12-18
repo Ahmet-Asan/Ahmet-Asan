@@ -13,7 +13,7 @@
 
 ## About me
 
-I’m Ahmet Asan, a full-stack developer based in Kocaeli, Türkiye, and the founder of AM0 Devs. I build web interfaces and mobile apps, integrate APIs and databases, and take care of deployment and server-side work when a project needs it. I coordinate our team’s work from planning through testing and release.
+I’m Ahmet Asan, a full-stack developer based in Kocaeli, Türkiye, and the founder of AM0 Devs. I build web interfaces and mobile apps for iOS and Android, integrate APIs and databases, and handle deployment and server-side work when a project calls for it. At AM0 Devs, I plan every project and contribute to its development, testing, and release.
 
 ![Animated pixel-art illustration of web, mobile, and server work](./assets/pixel-story-intro-en.webp)
 
@@ -42,6 +42,20 @@ Our team website brings together project pages, app download links, and privacy 
 ![An animated pixel-art browser cycling through project cards](./assets/pixel-story-am0-devs.webp)
 
 [Website source on GitHub](https://github.com/AM0-Devs/am0-devs-site) · [See the full AM0 Devs project catalog](https://am0-devs-site.web.app/en/projects/).
+
+## In development
+
+### AM0 Engine
+
+We’re building a C++20 and SDL3 game engine from scratch for our upcoming 2D and 2.5D games on mobile and PC. I help develop the engine, and we test it as we build a small game alongside it. We plan to make the project public soon.
+
+![Pixel animation of a tile moving across an isometric game grid](./assets/pixel-story-engine.webp)
+
+[**AM0 Engine project page**](https://am0-devs-site.web.app/en/projects/am0-engine/)
+
+## GitHub stats and contributions
+
+[![GitHub profile statistics and one-year contribution calendar](./assets/github-activity-en.webp)](https://github.com/Ahmet-Asan?tab=overview#js-contribution-activity-description)
 
 ## What I work with
 
