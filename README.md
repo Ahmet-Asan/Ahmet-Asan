@@ -1,25 +1,29 @@
 **English** · [Türkçe →](./README.tr.md)
 
-![Ahmet Asan, founder of AM0 Devs and full-stack developer](./assets/ahmet-asan-city-en.webp)
+![Ahmet Asan, founder of AM0 Devs and full-stack developer](./assets/pixel-story-cover-en.webp)
 
 <p align="center">
-  <a href="https://am0-devs-site.web.app/en/"><img width="168" src="./assets/profile-city-site-en.png" alt="AM0 Devs website"></a>
-  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/profile-city-team-en.png" alt="AM0 Devs team on GitHub"></a>
-  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/profile-city-play.png" alt="Google Play"></a>
+  <a href="https://am0-devs-site.web.app/en/"><img width="168" src="./assets/pixel-story-link-site-en.png" alt="AM0 Devs website"></a>
+  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/pixel-story-link-team-en.png" alt="AM0 Devs team on GitHub"></a>
+  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/pixel-story-link-play.png" alt="Google Play"></a>
   <br>
-  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/profile-city-linkedin.png" alt="LinkedIn"></a>
-  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/profile-city-lounge.png" alt="AI Lounge"></a>
+  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/pixel-story-link-linkedin.png" alt="LinkedIn"></a>
+  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/pixel-story-link-lounge.png" alt="AI Lounge"></a>
 </p>
 
 ## About me
 
 I’m Ahmet Asan, a full-stack developer based in Kocaeli, Türkiye, and the founder of AM0 Devs. I build web interfaces and mobile apps, integrate APIs and databases, and take care of deployment and server-side work when a project needs it. I coordinate our team’s work from planning through testing and release.
 
+![Animated pixel-art illustration of web, mobile, and server work](./assets/pixel-story-intro-en.webp)
+
 ## Published projects
 
 ### OkulNet
 
-OkulNet brings school announcements, class schedules, attendance, and parent appointment booking into one app. Teachers can record attendance, and students and parents can track absences.
+OkulNet brings school announcements, class schedules, attendance, and parent appointment booking into one app. Teachers can record attendance, and students and parents can track absences. I lead the OkulNet team and coordinate the project from planning through delivery.
+
+![An animated pixel-art illustration of attendance checks and a notification](./assets/pixel-story-okulnet.webp)
 
 [**Project details**](https://am0-devs-site.web.app/en/projects/okulnet/) · [**OkulNet on Google Play ↗**](https://play.google.com/store/apps/details?id=com.am0.okulnet)
 
@@ -27,13 +31,17 @@ OkulNet brings school announcements, class schedules, attendance, and parent app
 
 A game clock for chess, backgammon, and other tabletop games. Set the phone flat on the table and tilt it toward a player to switch turns and start their clock.
 
+![An animated pixel-art illustration of a phone tilting and switching the active timer](./assets/pixel-story-tiltmatch.webp)
+
 [**Project details**](https://am0-devs-site.web.app/en/projects/tiltmatch/) · [**TiltMatch Premium on Google Play ↗**](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium)
 
 ### AM0 Devs website
 
 Our team website brings together project pages, app download links, and privacy policies in Turkish, English, and German.
 
-[See the full AM0 Devs project catalog](https://am0-devs-site.web.app/en/projects/).
+![An animated pixel-art browser cycling through project cards](./assets/pixel-story-am0-devs.webp)
+
+[Website source on GitHub](https://github.com/AM0-Devs/am0-devs-site) · [See the full AM0 Devs project catalog](https://am0-devs-site.web.app/en/projects/).
 
 ## What I work with
 
