@@ -1,8 +1,15 @@
 [← English](https://github.com/Ahmet-Asan) · **Türkçe**
 
-![Ahmet Asan, AM0 Devs kurucusu ve mobil geliştirici](./assets/ahmet-asan-motion-tr.gif)
+![Ahmet Asan, AM0 Devs kurucusu ve mobil geliştirici](./assets/ahmet-asan-arcade-tr.gif)
 
-[**AM0 Devs Web Sitesi**](https://am0-devs.github.io/) · [**GitHub’da Ekibimiz**](https://github.com/AM0-Devs) · [**Google Play**](https://play.google.com/store/apps/dev?id=4836871961256269885) · [**LinkedIn**](https://www.linkedin.com/in/ahmet-asan-a792bb387) · [**AI Lounge**](https://ai.lounge.ai/@ahmet-asan)
+<p align="center">
+  <a href="https://am0-devs-site.web.app/"><img width="168" src="./assets/profile-link-site-tr.png" alt="AM0 Devs web sitesi"></a>
+  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/profile-link-team-tr.png" alt="GitHub’da AM0 Devs ekibi"></a>
+  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/profile-link-play.png" alt="Google Play"></a>
+  <br>
+  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/profile-link-linkedin.png" alt="LinkedIn"></a>
+  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/profile-link-lounge.png" alt="AI Lounge"></a>
+</p>
 
 ## Hakkımda
 
