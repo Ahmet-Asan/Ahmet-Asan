@@ -1,14 +1,14 @@
 **English** · [Türkçe →](./README.tr.md)
 
-![Ahmet Asan, founder of AM0 Devs and full-stack developer](./assets/ahmet-asan-cyberpunk-en.gif)
+![Ahmet Asan, founder of AM0 Devs and full-stack developer](./assets/ahmet-asan-city-en.webp)
 
 <p align="center">
-  <a href="https://am0-devs-site.web.app/en/"><img width="168" src="./assets/profile-neon-site-en.png" alt="AM0 Devs website"></a>
-  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/profile-neon-team-en.png" alt="AM0 Devs team on GitHub"></a>
-  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/profile-neon-play.png" alt="Google Play"></a>
+  <a href="https://am0-devs-site.web.app/en/"><img width="168" src="./assets/profile-city-site-en.png" alt="AM0 Devs website"></a>
+  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/profile-city-team-en.png" alt="AM0 Devs team on GitHub"></a>
+  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/profile-city-play.png" alt="Google Play"></a>
   <br>
-  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/profile-neon-linkedin.png" alt="LinkedIn"></a>
-  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/profile-neon-lounge.png" alt="AI Lounge"></a>
+  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/profile-city-linkedin.png" alt="LinkedIn"></a>
+  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/profile-city-lounge.png" alt="AI Lounge"></a>
 </p>
 
 ## About me

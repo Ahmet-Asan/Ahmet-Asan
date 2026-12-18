@@ -1,14 +1,14 @@
 [← English](https://github.com/Ahmet-Asan) · **Türkçe**
 
-![Ahmet Asan, AM0 Devs kurucusu ve full-stack geliştirici](./assets/ahmet-asan-cyberpunk-tr.gif)
+![Ahmet Asan, AM0 Devs kurucusu ve full-stack geliştirici](./assets/ahmet-asan-city-tr.webp)
 
 <p align="center">
-  <a href="https://am0-devs-site.web.app/"><img width="168" src="./assets/profile-neon-site-tr.png" alt="AM0 Devs web sitesi"></a>
-  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/profile-neon-team-tr.png" alt="GitHub’da AM0 Devs ekibi"></a>
-  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/profile-neon-play.png" alt="Google Play"></a>
+  <a href="https://am0-devs-site.web.app/"><img width="168" src="./assets/profile-city-site-tr.png" alt="AM0 Devs web sitesi"></a>
+  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/profile-city-team-tr.png" alt="GitHub’da AM0 Devs ekibi"></a>
+  <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/profile-city-play.png" alt="Google Play"></a>
   <br>
-  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/profile-neon-linkedin.png" alt="LinkedIn"></a>
-  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/profile-neon-lounge.png" alt="AI Lounge"></a>
+  <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/profile-city-linkedin.png" alt="LinkedIn"></a>
+  <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/profile-city-lounge.png" alt="AI Lounge"></a>
 </p>
 
 ## Hakkımda
