@@ -11,9 +11,11 @@
   <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/pixel-story-link-lounge.png" alt="AI Lounge"></a>
 </p>
 
-## About me
+## At a glance
 
-I’m Ahmet Asan, a full-stack developer based in Kocaeli, Türkiye, and the founder of AM0 Devs. I build web interfaces and mobile apps for iOS and Android, integrate APIs and databases, and handle deployment and server-side work when a project calls for it. At AM0 Devs, I plan every project and contribute to its development, testing, and release.
+I’m Ahmet Asan, the founder of AM0 Devs and a full-stack developer working across web, iOS, Android and servers. I plan every AM0 Devs project and contribute to development and release.
+
+[**More about me on AM0 Devs**](https://am0-devs-site.web.app/en/team/#crew-ahmet-asan)
 
 ![Animated pixel-art illustration of web, mobile, and server work](./assets/pixel-story-intro-en.webp)
 
@@ -21,23 +23,23 @@ I’m Ahmet Asan, a full-stack developer based in Kocaeli, Türkiye, and the fou
 
 ### OkulNet
 
-OkulNet brings school announcements, class schedules, attendance, and parent appointment booking into one app. Teachers can record attendance, and students and parents can track absences. I lead the OkulNet team and coordinate the project from planning through delivery.
+A school app for attendance, announcements and parent appointments.
 
 ![An animated pixel-art illustration of attendance checks and a notification](./assets/pixel-story-okulnet.webp)
 
-[**Project details**](https://am0-devs-site.web.app/en/projects/okulnet/) · [**OkulNet on Google Play ↗**](https://play.google.com/store/apps/details?id=com.am0.okulnet)
+[**AM0 Devs project details**](https://am0-devs-site.web.app/en/projects/okulnet/) · [**OkulNet on Google Play ↗**](https://play.google.com/store/apps/details?id=com.am0.okulnet)
 
 ### TiltMatch Premium
 
-A game clock for chess, backgammon, and other tabletop games. Set the phone flat on the table and tilt it toward a player to switch turns and start their clock.
+A clock for board games. Tilt the phone to switch turns.
 
 ![An animated pixel-art illustration of a phone tilting and switching the active timer](./assets/pixel-story-tiltmatch.webp)
 
-[**Project details**](https://am0-devs-site.web.app/en/projects/tiltmatch/) · [**TiltMatch Premium on Google Play ↗**](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium)
+[**AM0 Devs project details**](https://am0-devs-site.web.app/en/projects/tiltmatch/) · [**TiltMatch Premium on Google Play ↗**](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium)
 
 ### AM0 Devs website
 
-Our team website brings together project pages, app download links, and privacy policies in Turkish, English, and German.
+Our multilingual project catalog, app links and privacy policies.
 
 ![An animated pixel-art browser cycling through project cards](./assets/pixel-story-am0-devs.webp)
 
@@ -47,11 +49,11 @@ Our team website brings together project pages, app download links, and privacy 
 
 ### AM0 Engine
 
-We’re building a C++20 and SDL3 game engine from scratch for our upcoming 2D and 2.5D games on mobile and PC. I help develop the engine, and we test it as we build a small game alongside it. We plan to make the project public soon.
+A C++20 and SDL3 engine for 2D and 2.5D games on mobile and PC. We plan to make the project public soon.
 
 ![Pixel animation of a tile moving across an isometric game grid](./assets/pixel-story-engine.webp)
 
-[**AM0 Engine project page**](https://am0-devs-site.web.app/en/projects/am0-engine/)
+[**AM0 Devs project details**](https://am0-devs-site.web.app/en/projects/am0-engine/)
 
 ## GitHub stats and contributions
 
@@ -69,5 +71,3 @@ We’re building a C++20 and SDL3 game engine from scratch for our upcoming 2D a
   <img src="./assets/pixel-tech-release-en.webp" width="380" alt="Servers and releases. Linux, Git, Firebase Hosting and Emulator Suite. Device testing, Google Play and TestFlight.">
   <img src="./assets/pixel-tech-bi-en.webp" width="380" alt="Business intelligence and ERP. Mobile dashboards, reporting, ERP sources, PowerPoint exports and email attachments.">
 </p>
-
-I also coordinate product planning and delivery, track feature parity between web and mobile, and troubleshoot operating systems and hardware when needed.

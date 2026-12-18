@@ -11,9 +11,11 @@
   <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/pixel-story-link-lounge.png" alt="AI Lounge"></a>
 </p>
 
-## Hakkımda
+## Kısaca
 
-Ben Ahmet Asan. Kocaeli’de yaşayan bir full-stack geliştirici ve AM0 Devs’in kurucusuyum. Web arayüzleri ve iOS ile Android için mobil uygulamalar geliştiriyorum. API ve veri tabanı entegrasyonları yapıyor, proje gerektirdiğinde sunucu ve yayına alma işleriyle ilgileniyorum. AM0 Devs’te her projenin planlamasını yürütüyor, geliştirme, test ve yayın aşamalarına katkı sağlıyorum.
+Ben Ahmet Asan, AM0 Devs’in kurucusu ve full-stack geliştiriciyim. Web, iOS, Android ve sunucu tarafında çalışıyorum. AM0 Devs’te tüm projeleri planlıyor, geliştirme ve yayına katkı sağlıyorum.
+
+[**AM0 Devs’te hakkımda daha fazla bilgi**](https://am0-devs-site.web.app/ekip/#crew-ahmet-asan)
 
 ![Web, mobil ve sunucu çalışmalarını gösteren piksel animasyon](./assets/pixel-story-intro-tr.webp)
 
@@ -21,23 +23,23 @@ Ben Ahmet Asan. Kocaeli’de yaşayan bir full-stack geliştirici ve AM0 Devs’
 
 ### OkulNet
 
-Okul duyurularını, ders programını, yoklamayı ve veli randevularını tek uygulamada toplar. Öğretmenler yoklama alabilir, öğrenciler ve veliler devamsızlıkları takip edebilir. OkulNet ekibine liderlik ediyor ve projeyi planlamadan teslimata kadar koordine ediyorum.
+Yoklama, duyuru ve veli randevuları için bir okul uygulaması.
 
 ![Yoklama işaretlerini ve bildirimi gösteren piksel animasyon](./assets/pixel-story-okulnet.webp)
 
-[**Proje detayı**](https://am0-devs-site.web.app/projeler/okulnet/) · [**OkulNet’i Google Play’de gör ↗**](https://play.google.com/store/apps/details?id=com.am0.okulnet)
+[**AM0 Devs’te ayrıntılı bilgi**](https://am0-devs-site.web.app/projeler/okulnet/) · [**OkulNet’i Google Play’de gör ↗**](https://play.google.com/store/apps/details?id=com.am0.okulnet)
 
 ### TiltMatch Premium
 
-Satranç, tavla ve diğer masa oyunları için bir oyun saati. Telefonu masaya düz koyup ilgili oyuncuya doğru eğdiğinde sıra değişir ve o oyuncunun süresi işlemeye başlar.
+Telefonu eğerek oyuncu sırasını değiştirdiğin masa oyunu saati.
 
 ![Telefonun eğilmesiyle aktif saatin değiştiğini gösteren piksel animasyon](./assets/pixel-story-tiltmatch.webp)
 
-[**Proje detayı**](https://am0-devs-site.web.app/projeler/tiltmatch/) · [**TiltMatch Premium’u Google Play’de gör ↗**](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium)
+[**AM0 Devs’te ayrıntılı bilgi**](https://am0-devs-site.web.app/projeler/tiltmatch/) · [**TiltMatch Premium’u Google Play’de gör ↗**](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium)
 
 ### AM0 Devs web sitesi
 
-Proje sayfalarımızı, uygulama indirme bağlantılarını ve gizlilik politikalarını Türkçe, İngilizce ve Almanca sunan ekip sitemiz.
+Üç dilli proje kataloğumuz, uygulama bağlantılarımız ve gizlilik politikalarımız.
 
 ![Tarayıcıda proje kartlarını sırayla öne çıkaran piksel animasyon](./assets/pixel-story-am0-devs.webp)
 
@@ -47,11 +49,11 @@ Proje sayfalarımızı, uygulama indirme bağlantılarını ve gizlilik politika
 
 ### AM0 Engine
 
-Mobil ve PC için geliştirdiğimiz 2D ve 2.5D oyunlarda kullanmak üzere C++20 ve SDL3 ile sıfırdan bir oyun motoru yazıyoruz. Motorun geliştirilmesine katkı sağlıyorum ve ekibimizle birlikte küçük bir örnek oyun üzerinden motoru sınayarak ilerliyoruz. Projeyi yakında herkese açmayı planlıyoruz.
+Mobil ve PC için C++20 ve SDL3 tabanlı 2D/2.5D oyun motoru. Projeyi yakında herkese açmayı planlıyoruz.
 
 ![İzometrik oyun ızgarasında ilerleyen bir nesnenin piksel animasyonu](./assets/pixel-story-engine.webp)
 
-[**AM0 Engine proje sayfası**](https://am0-devs-site.web.app/projeler/am0-engine/)
+[**AM0 Devs’te ayrıntılı bilgi**](https://am0-devs-site.web.app/projeler/am0-engine/)
 
 ## GitHub istatistikleri ve katkılar
 
@@ -69,5 +71,3 @@ Mobil ve PC için geliştirdiğimiz 2D ve 2.5D oyunlarda kullanmak üzere C++20 
   <img src="./assets/pixel-tech-release-tr.webp" width="380" alt="Sunucu ve yayın. Linux, Git, Firebase Hosting ve Emulator Suite. Cihaz testleri, Google Play ve TestFlight.">
   <img src="./assets/pixel-tech-bi-tr.webp" width="380" alt="İş zekâsı ve ERP. Mobil gösterge panoları, raporlama, ERP kaynakları, PowerPoint’e aktarma ve e-posta ekleri.">
 </p>
-
-Ürün planlama ve teslim süreçlerini koordine ediyor, web ve mobil arasındaki özellik uyumunu takip ediyor, gerektiğinde işletim sistemi ve donanım sorunlarını gideriyorum.
