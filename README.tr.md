@@ -45,14 +45,15 @@ Proje sayfalarımızı, uygulama indirme bağlantılarını ve gizlilik politika
 
 ## Teknolojiler ve çalışma alanlarım
 
-| Alan | Teknolojiler ve yöntemler |
-| :--- | :--- |
-| **Web geliştirme** | HTML, CSS ve JavaScript ile ekran boyutuna uyumlu web siteleri ve arayüzler |
-| **Mobil geliştirme** | Android ve iOS için Flutter ve Dart, telefon ve tablete uyarlanan ekranlar, farklı kullanıcı rollerine özel arayüzler |
-| **Mimari ve API entegrasyonu** | Riverpod ile durum yönetimi, katmanlı uygulama mimarisi, REST API’leri ve JSON ayrıştırma |
-| **Arka uç ve yerel veri** | Firebase Authentication, Cloud Firestore, Firebase Storage ve SQLite |
-| **İş zekâsı ve ERP** | Mobil gösterge panoları ve raporlama, ERP veri kaynaklarıyla çalışma, PowerPoint’e aktarma ve e-posta ekleri |
-| **Yerelleştirme** | Türkçe, İngilizce ve Almanca arayüzler, çeviri katalogları, web ve mobil sürümler arasında özellik uyumu |
-| **Test ve yayın** | Flutter widget ve API entegrasyon testleri, Firebase Emulator Suite, Android cihaz testleri, Google Play yayınları ve iOS TestFlight hazırlığı |
-| **Ürün ve ekip yönetimi** | Özelliklerin planlanması, ekip koordinasyonu, geliştirmeden yayına teslimat |
-| **Sunucu ve yayın** | Firebase Hosting, Linux, sunucu kurulumu ve sorun giderme, bilgisayar donanımında arıza tespiti |
+<p align="center">
+  <img src="./assets/pixel-tech-web-tr.webp" width="380" alt="Web geliştirme. HTML, CSS ve JavaScript. Ekran boyutuna uyumlu arayüzler ve Türkçe, İngilizce, Almanca yerelleştirme.">
+  <img src="./assets/pixel-tech-mobile-tr.webp" width="380" alt="Mobil geliştirme. Flutter, Dart, Android ve iOS. Telefon ve tablet arayüzleri, rol bazlı ekranlar ve widget testleri.">
+  <br>
+  <img src="./assets/pixel-tech-api-tr.webp" width="380" alt="Mimari ve API. Riverpod, REST ve JSON. Katmanlı mimari, durum yönetimi, ayrıştırma ve entegrasyon testleri.">
+  <img src="./assets/pixel-tech-data-tr.webp" width="380" alt="Arka uç ve veri. Firebase Authentication, Cloud Firestore, Firebase Storage ve SQLite.">
+  <br>
+  <img src="./assets/pixel-tech-release-tr.webp" width="380" alt="Sunucu ve yayın. Linux, Git, Firebase Hosting ve Emulator Suite. Cihaz testleri, Google Play ve TestFlight.">
+  <img src="./assets/pixel-tech-bi-tr.webp" width="380" alt="İş zekâsı ve ERP. Mobil gösterge panoları, raporlama, ERP kaynakları, PowerPoint’e aktarma ve e-posta ekleri.">
+</p>
+
+Ürün planlama ve teslim süreçlerini koordine ediyor, web ve mobil arasındaki özellik uyumunu takip ediyor, gerektiğinde işletim sistemi ve donanım sorunlarını gideriyorum.

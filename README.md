@@ -45,14 +45,15 @@ Our team website brings together project pages, app download links, and privacy 
 
 ## What I work with
 
-| Area | Technologies and workflows |
-| :--- | :--- |
-| **Web development** | Responsive websites and web interfaces, HTML, CSS, and JavaScript |
-| **Mobile development** | Flutter and Dart for Android and iOS, adaptive layouts for phones and tablets, and interfaces for multiple user roles |
-| **Architecture and APIs** | Riverpod for state management, layered app architecture, REST APIs, and JSON parsing |
-| **Backend and local data** | Firebase Authentication, Cloud Firestore, Firebase Storage, and SQLite |
-| **Business intelligence and ERP** | Mobile dashboards and reporting, ERP data-source workflows, PowerPoint export, and email attachments |
-| **Localization** | Turkish, English, and German interfaces, translation catalogs, and feature parity across web and mobile |
-| **Testing and releases** | Flutter widget and API integration tests, Firebase Emulator Suite, Android device testing, Google Play releases, and iOS TestFlight preparation |
-| **Product and team leadership** | Feature planning, team coordination, and delivery from implementation through release |
-| **Deployment and systems** | Firebase Hosting, Linux, server setup and troubleshooting, and computer hardware troubleshooting |
+<p align="center">
+  <img src="./assets/pixel-tech-web-en.webp" width="380" alt="Web development. HTML, CSS and JavaScript. Responsive interfaces and Turkish, English and German localization.">
+  <img src="./assets/pixel-tech-mobile-en.webp" width="380" alt="Mobile development. Flutter, Dart, Android and iOS. Phone and tablet layouts, role-based interfaces and widget tests.">
+  <br>
+  <img src="./assets/pixel-tech-api-en.webp" width="380" alt="Architecture and APIs. Riverpod, REST and JSON. Layered architecture, state management, parsing and integration tests.">
+  <img src="./assets/pixel-tech-data-en.webp" width="380" alt="Backend and data. Firebase Authentication, Cloud Firestore, Firebase Storage and SQLite.">
+  <br>
+  <img src="./assets/pixel-tech-release-en.webp" width="380" alt="Servers and releases. Linux, Git, Firebase Hosting and Emulator Suite. Device testing, Google Play and TestFlight.">
+  <img src="./assets/pixel-tech-bi-en.webp" width="380" alt="Business intelligence and ERP. Mobile dashboards, reporting, ERP sources, PowerPoint exports and email attachments.">
+</p>
+
+I also coordinate product planning and delivery, track feature parity between web and mobile, and troubleshoot operating systems and hardware when needed.
