@@ -11,63 +11,48 @@
   <a href="https://ai.lounge.ai/@ahmet-asan"><img width="168" src="./assets/pixel-story-link-lounge.png" alt="AI Lounge"></a>
 </p>
 
-## Kısaca
+[AM0 Devs](https://github.com/AM0-Devs)’in kurucusu ve full-stack geliştiriciyim. Web, iOS, Android ve sunucu tarafında çalışıyorum. AM0 Devs’te tüm projeleri planlıyor, geliştirme ve yayına katkı sağlıyorum. [Hakkımda daha fazlası](https://am0-devs-site.web.app/ekip/#crew-ahmet-asan)
 
-Ben Ahmet Asan, AM0 Devs’in kurucusu ve full-stack geliştiriciyim. Web, iOS, Android ve sunucu tarafında çalışıyorum. AM0 Devs’te tüm projeleri planlıyor, geliştirme ve yayına katkı sağlıyorum.
+## Neler kullanıyorum
 
-[**AM0 Devs’te hakkımda daha fazla bilgi**](https://am0-devs-site.web.app/ekip/#crew-ahmet-asan)
+<p align="center">
+  <img src="./assets/pixel-tech-web-tr.webp" width="49%" alt="Web geliştirme. HTML, CSS ve JavaScript. Ekran boyutuna uyumlu arayüzler ve Türkçe, İngilizce, Almanca yerelleştirme.">
+  <img src="./assets/pixel-tech-mobile-tr.webp" width="49%" alt="Mobil geliştirme. Flutter, Dart, Android ve iOS. Telefon ve tablet arayüzleri, rol bazlı ekranlar ve widget testleri.">
+  <img src="./assets/pixel-tech-api-tr.webp" width="49%" alt="Mimari ve API. Riverpod, REST ve JSON. Katmanlı mimari, durum yönetimi, ayrıştırma ve entegrasyon testleri.">
+  <img src="./assets/pixel-tech-data-tr.webp" width="49%" alt="Arka uç ve veri. Firebase Authentication, Cloud Firestore, Firebase Storage ve SQLite.">
+  <img src="./assets/pixel-tech-release-tr.webp" width="49%" alt="Sunucu ve yayın. Linux, Git, Firebase Hosting ve Emulator Suite. Cihaz testleri, Google Play ve TestFlight.">
+  <img src="./assets/pixel-tech-bi-tr.webp" width="49%" alt="İş zekâsı ve ERP. Mobil gösterge panoları, raporlama, ERP kaynakları, PowerPoint’e aktarma ve e-posta ekleri.">
+</p>
 
-![Web, mobil ve sunucu çalışmalarını gösteren piksel animasyon](./assets/pixel-story-intro-tr.webp)
-
-## Yayındaki projeler
-
-### OkulNet
-
-Yoklama, duyuru ve veli randevuları için bir okul uygulaması.
-
-![Yoklama işaretlerini ve bildirimi gösteren piksel animasyon](./assets/pixel-story-okulnet.webp)
-
-[**AM0 Devs’te ayrıntılı bilgi**](https://am0-devs-site.web.app/projeler/okulnet/) · [**OkulNet’i Google Play’de gör ↗**](https://play.google.com/store/apps/details?id=com.am0.okulnet)
-
-### TiltMatch Premium
-
-Telefonu eğerek oyuncu sırasını değiştirdiğin masa oyunu saati.
-
-![Telefonun eğilmesiyle aktif saatin değiştiğini gösteren piksel animasyon](./assets/pixel-story-tiltmatch.webp)
-
-[**AM0 Devs’te ayrıntılı bilgi**](https://am0-devs-site.web.app/projeler/tiltmatch/) · [**TiltMatch Premium’u Google Play’de gör ↗**](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium)
-
-### AM0 Devs web sitesi
-
-Üç dilli proje kataloğumuz, uygulama bağlantılarımız ve gizlilik politikalarımız.
-
-![Tarayıcıda proje kartlarını sırayla öne çıkaran piksel animasyon](./assets/pixel-story-am0-devs.webp)
-
-[Web sitesinin GitHub deposu](https://github.com/AM0-Devs/am0-devs-site) · [AM0 Devs proje kataloğunu gör](https://am0-devs-site.web.app/projeler/).
-
-## Geliştirme aşamasında
-
-### AM0 Engine
-
-Mobil ve PC için C++20 ve SDL3 tabanlı 2D/2.5D oyun motoru. Projeyi yakında herkese açmayı planlıyoruz.
-
-![İzometrik oyun ızgarasında ilerleyen bir nesnenin piksel animasyonu](./assets/pixel-story-engine.webp)
-
-[**AM0 Devs’te ayrıntılı bilgi**](https://am0-devs-site.web.app/projeler/am0-engine/)
-
-## GitHub istatistikleri ve katkılar
+## GitHub etkinliği
 
 [![GitHub profil istatistikleri ve son bir yıllık katkı takvimi](./assets/github-activity-tr.webp)](https://github.com/Ahmet-Asan?tab=overview#js-contribution-activity-description)
 
-## Teknolojiler ve çalışma alanlarım
+## Projeler
 
-<p align="center">
-  <img src="./assets/pixel-tech-web-tr.webp" width="380" alt="Web geliştirme. HTML, CSS ve JavaScript. Ekran boyutuna uyumlu arayüzler ve Türkçe, İngilizce, Almanca yerelleştirme.">
-  <img src="./assets/pixel-tech-mobile-tr.webp" width="380" alt="Mobil geliştirme. Flutter, Dart, Android ve iOS. Telefon ve tablet arayüzleri, rol bazlı ekranlar ve widget testleri.">
-  <br>
-  <img src="./assets/pixel-tech-api-tr.webp" width="380" alt="Mimari ve API. Riverpod, REST ve JSON. Katmanlı mimari, durum yönetimi, ayrıştırma ve entegrasyon testleri.">
-  <img src="./assets/pixel-tech-data-tr.webp" width="380" alt="Arka uç ve veri. Firebase Authentication, Cloud Firestore, Firebase Storage ve SQLite.">
-  <br>
-  <img src="./assets/pixel-tech-release-tr.webp" width="380" alt="Sunucu ve yayın. Linux, Git, Firebase Hosting ve Emulator Suite. Cihaz testleri, Google Play ve TestFlight.">
-  <img src="./assets/pixel-tech-bi-tr.webp" width="380" alt="İş zekâsı ve ERP. Mobil gösterge panoları, raporlama, ERP kaynakları, PowerPoint’e aktarma ve e-posta ekleri.">
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://am0-devs-site.web.app/projeler/okulnet/"><img src="./assets/pixel-story-okulnet.webp" width="100%" alt="OkulNet"></a><br>
+      <b>OkulNet</b><br>Yoklama, duyuru ve veli randevuları için bir okul uygulaması.<br>
+      <a href="https://am0-devs-site.web.app/projeler/okulnet/">Detay</a> · <a href="https://play.google.com/store/apps/details?id=com.am0.okulnet">Google Play</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://am0-devs-site.web.app/projeler/tiltmatch/"><img src="./assets/pixel-story-tiltmatch.webp" width="100%" alt="TiltMatch"></a><br>
+      <b>TiltMatch</b><br>Masa oyunu saati. Telefonu eğince sıra değişir.<br>
+      <a href="https://am0-devs-site.web.app/projeler/tiltmatch/">Detay</a> · <a href="https://play.google.com/store/apps/details?id=com.am0.tiltmatch.premium">Google Play</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://am0-devs-site.web.app/projeler/am0-engine/"><img src="./assets/pixel-story-engine.webp" width="100%" alt="AM0 Engine"></a><br>
+      <b>AM0 Engine</b><br>C++20 ve SDL3 ile oyun motoru. Geliştiriliyor.<br>
+      <a href="https://am0-devs-site.web.app/projeler/am0-engine/">Detay</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://am0-devs-site.web.app/"><img src="./assets/pixel-story-am0-devs.webp" width="100%" alt="AM0 Devs sitesi"></a><br>
+      <b>AM0 Devs sitesi</b><br>Tüm projelerimiz ve politikalarımız, üç dilde.<br>
+      <a href="https://am0-devs-site.web.app/">Detay</a> · <a href="https://github.com/AM0-Devs/am0-devs-site">GitHub</a>
+    </td>
+  </tr>
+</table>
