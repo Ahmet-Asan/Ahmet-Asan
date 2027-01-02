@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://am0-devs-site.web.app/en/"><img width="168" src="./assets/pixel-story-link-site-en.png" alt="AM0 Devs website"></a>
-  <a href="https://github.com/AM0-Devs"><img width="167" src="./assets/pixel-story-link-team-en.png" alt="AM0 Devs team on GitHub"></a>
+  <a href="https://github.com/AM0-Devs"><img width="168" src="./assets/pixel-story-link-team-en.png" alt="AM0 Devs team on GitHub"></a>
   <a href="https://play.google.com/store/apps/dev?id=4836871961256269885"><img width="168" src="./assets/pixel-story-link-play.png" alt="Google Play"></a>
   <br>
   <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img width="168" src="./assets/pixel-story-link-linkedin.png" alt="LinkedIn"></a>
